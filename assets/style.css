@@ -8,7 +8,7 @@
   --topic-bar-height: 110px;
   --radius-md: 14px;
 
-    /* Surfaces */
+  /* Surfaces */
   --border: rgba(17, 24, 39, 0.12);
   --card: #ffffff;
   --shadow: 0 10px 28px rgba(17, 24, 39, 0.08);
@@ -23,8 +23,7 @@
   /* Fonts */
   --titles-font-colour: #fff2e8;
 
-
-    /* Code */
+  /* Code */
   --code-bg: #fff2e8;
   --code-border: rgba(17, 24, 39, 0.1);
   --code-tag: #2563eb;
@@ -38,6 +37,26 @@
   --code-class: #ffd166;
   --code-id: #ef476f;
 
+  /* JavaScript Code Theme */
+  /* Core syntax */
+  --code-keyword: #7c3aed; /* async, return, const */
+  --code-function: #2563eb; /* function names */
+  --code-variable: #0f766e; /* let x */
+  --code-constant: #dc2626; /* TRUE, API_URL */
+  --code-operator: #475569; /* = + => */
+  --code-string: #b45309; /* "hello" */
+  --code-number: #9333ea; /* 42 */
+  --code-boolean: #ea580c; /* true, false */
+  --code-null: #64748b; /* null, undefined */
+
+  /* Structural */
+  --code-bracket: #334155;
+  --code-comment: #94a3b8;
+  --code-method: #0284c7; /* .map() .filter() */
+  --code-object: #0891b2; /* window, document */
+  --code-property-js: #0ea5e9; /* obj.value */
+  --code-event: #db2777; /* click, submit */
+
   /* Sidebar */
   --sidebar-bg: #1c4532;
   --sidebar-text: #fff2e8;
@@ -47,11 +66,10 @@
 
   --radius-lg: 20px;
 
-    /* Status */
+  /* Status */
   --status-complete: #16a34a;
   --status-progress: #f59e0b;
   --status-not: #dc2626;
-
 }
 
 *,
@@ -317,12 +335,24 @@ code {
   color: var(--code-text);
 }
 
-.code-selector { color: var(--code-selector); }
-.code-property { color: var(--code-property); }
-.code-value    { color: var(--code-value); }
-.code-brace    { color: var(--code-brace); }
-.code-class    { color: var(--code-class); }
-.code-id       { color: var(--code-id); }
+.code-selector {
+  color: var(--code-selector);
+}
+.code-property {
+  color: var(--code-property);
+}
+.code-value {
+  color: var(--code-value);
+}
+.code-brace {
+  color: var(--code-brace);
+}
+.code-class {
+  color: var(--code-class);
+}
+.code-id {
+  color: var(--code-id);
+}
 
 pre code {
   display: block;
@@ -435,7 +465,7 @@ p code {
 
 /* Code blocks */
 pre {
-   background: var(--code-bg);
+  background: var(--code-bg);
   color: #2c2c2c;
   padding: 0.85rem 1rem;
   border-radius: 10px;
@@ -445,8 +475,6 @@ pre {
   border-left: 6px solid #f97316;
   border-left: 6px solid #334155;
 }
-
-
 
 pre code {
   background: transparent;

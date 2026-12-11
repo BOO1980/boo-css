@@ -29,9 +29,9 @@
       <details class="nav-group" open>
         <summary>Notes</summary>
         <nav class="nav-list" aria-label="Notes">
-          <a href="${href('css-notes/css-overview.html')}" data-page="overview">Main Overview</a>
-          <a href="${href('css-notes/css-meta-viewport.html')}" data-page="meta-viewport">Meta Viewport</a>
-          <a href="${href('css-notes/css-default-browser-styles.html')}" data-page="default-browser-styles">Default Browser Styles</a>  
+          <a href="${href('css-notes/css-overview.html')}" data-page="overview">CSS: Overview</a>
+          <a href="${href('css-notes/css-meta-viewport.html')}" data-page="meta-viewport">CSS: Meta Viewport</a>
+          <a href="${href('css-notes/css-default-browser-styles.html')}" data-page="default-browser-styles">CSS: Default Browser Styles</a>  
         </nav>
       </details>
       <details class="nav-group">
